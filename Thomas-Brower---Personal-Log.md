@@ -1,1 +1,1 @@
-Week 1 (Sep 5th - 9th):  Uploaded the existing code for Fantasy DJ to the repo
+Week 1 (Sep 5th - 9th):  Uploaded the existing code for Fantasy DJ to the repo, as well as met with the team and our client (Steve Rubin). Discussed some ideas for moving forward with the project.
