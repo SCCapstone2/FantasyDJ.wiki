@@ -1,11 +1,3 @@
-**September 6, 2016**
-
-- We all met as a group briefly last Friday (September 2) and met with our client Steve. 
-
-- Learned how fantasy football works in order to get a better idea of how the game will operate and what features need to be included.
-
-- Looked at templates on Iconic.
-
 **September 12, 2016**
 
 - As a group we met last Friday (September 9) to discuss the code that we currently have and what changes will have to be made in order to achieve some working application. 
@@ -15,3 +7,11 @@
 - We met with Dr. Jose Vidal to discuss our progress on the project thus far. https://github.com/SCCapstone2/FantasyDJ/wiki/Vidal-Meeting-Notes
 
 - Began working on the Project Description: https://github.com/SCCapstone2/FantasyDJ/wiki/Project-Description
+
+**September 6, 2016**
+
+- We all met as a group briefly last Friday (September 2) and met with our client Steve. 
+
+- Learned how fantasy football works in order to get a better idea of how the game will operate and what features need to be included.
+
+- Looked at templates on Iconic.
