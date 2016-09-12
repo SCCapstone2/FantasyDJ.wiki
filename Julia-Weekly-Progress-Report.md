@@ -1,6 +1,7 @@
 ### Week 2 (Sept 3 - Sept 10)
 
 Added all milestones to Github and began looking at ionic.
+Met with team on Friday. 
 
 
 
