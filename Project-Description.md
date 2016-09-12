@@ -6,4 +6,7 @@
 
 **Secondary Contacts:** Sydney Larson (slarson@email.sc.edu), Philip Oliver-Paul (oliverpa@email.sc.edu), & Julia Strout (jstrout@email.sc.edu).
 
-**Personas:**
+**Personas:**  
+Persona 1: Entrepreneur - https://github.com/SCCapstone2/FantasyDJ/wiki/Persona-1--- Entrepreneur
+Persona 2:  
+Persona 3:
