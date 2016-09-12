@@ -1,3 +1,9 @@
+## Sept 12, 2016
+
+Met with team on Friday.
+
+Discovered upon further investigation of current code that it will definitely have to be updated to the newest version of Ionic to function correctly.
+
 ## Sept 6, 2016
 
 Looked over existing project code provided by client (Steve) and Tom. Skimmed over documentation for Ionic framework and managed to build an APK from provided code.
