@@ -9,4 +9,4 @@
 **Personas:**  
 Persona 1: https://github.com/SCCapstone2/FantasyDJ/wiki/Persona-1---Entrepreneur  
 Persona 2: https://github.com/SCCapstone2/FantasyDJ/wiki/Persona-2---Youth  
-Persona 3:
+Persona 3: https://github.com/SCCapstone2/FantasyDJ/wiki/Persona-3-Youth
