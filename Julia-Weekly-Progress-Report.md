@@ -1,3 +1,9 @@
+### Week 3 (Sept 11 - 17)
+
+Began Ionic 2 tutorial. 
+Met with team on Friday to do rough design. Finished my design over the weekend.
+
+
 ### Week 2 (Sept 3 - Sept 10)
 
 Added all milestones to Github and began looking at ionic.
