@@ -2,4 +2,6 @@
 
 ## Week 2 (Sept 5th - 9th): Met with the team on Friday and discussed stylistic options for moving forward with FantasyDJ.
 
-## Week 2 (
+## Week 3 (12th - 16th): Other than meeting with the group to finish up milestone 5, I didn't do anything this week. 
+
+## Week 4 (19th - 23rd): Updated the readMe to reflect the new team roster, including some of the folks who helped build the current iteration of the project. 
