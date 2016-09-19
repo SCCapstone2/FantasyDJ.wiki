@@ -1,3 +1,9 @@
+## Sept 19, 2016
+
+Added links to milestone pages to their corresponding issues.
+
+Met with team on Friday and worked on sketch for M5.
+
 ## Sept 12, 2016
 
 Met with team on Friday.
