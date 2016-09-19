@@ -1,4 +1,10 @@
-**September 12, 2016**
+**September 19, 2016 (Week 3)**  
+
+- Met as a group on Friday (September 16) to begin the rough design. I began to draw mine out. 
+
+- Began looking with ionic 2, since it will need to be used in our project.
+
+**September 12, 2016 (Week 2)**
 
 - As a group we met last Friday (September 9) to discuss the code that we currently have and what changes will have to be made in order to achieve some working application. 
 
@@ -8,7 +14,7 @@
 
 - Began working on the Project Description: https://github.com/SCCapstone2/FantasyDJ/wiki/Project-Description
 
-**September 6, 2016**
+**September 6, 2016 (Week 1)**
 
 - We all met as a group briefly last Friday (September 2) and met with our client Steve. 
 
