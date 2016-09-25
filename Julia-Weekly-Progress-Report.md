@@ -1,4 +1,4 @@
-### Week 2 (Sept 18 - 24)
+### Week 4 (Sept 18 - 24)
 
 Did not meet as group this week. Worked on Ionic tutorial. Scheduled meeting with our client, Steve.
 
