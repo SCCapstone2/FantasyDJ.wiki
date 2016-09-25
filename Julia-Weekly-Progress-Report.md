@@ -1,6 +1,6 @@
 ### Week 4 (Sept 18 - 24)
 
-Did not meet as group this week. Worked on Ionic tutorial. Scheduled meeting with our client, Steve.
+Did not meet as group this week. Finished Ionic tutorial and created simple app. Scheduled meeting with our client, Steve.
 
 ### Week 3 (Sept 11 - 17)
 
