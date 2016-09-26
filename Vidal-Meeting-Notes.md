@@ -1,3 +1,22 @@
+### Sep. 26
+
+Rough designs were done before knowing all the details.
+
+Rough designs are OK, need more details: CRUD, show all the buttons needed.
+
+Current app uses spotify to do a search for songs/artists. 
+
+Already using firebase dbase https://www.firebase.com/docs/web/libraries/ionic/guide.html 
+
+Might need a server process to update winner every night. 
+
+Think about push notifications. 
+
+For next meeting:
+
+- M6: Detailed design 
+- Work on learning ionic+firebase 
+
 ### Sep. 12
 
 Sydney, Philip.
