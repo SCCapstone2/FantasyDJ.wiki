@@ -1,3 +1,7 @@
+## Sept 25, 2016
+
+Worked on Ionic 2 tutorial. Uploaded sketches for M5. Researched wireframing (Pencil, Axure) and color palette (paletton) tools.
+
 ## Sept 19, 2016
 
 Added links to milestone pages to their corresponding issues.
