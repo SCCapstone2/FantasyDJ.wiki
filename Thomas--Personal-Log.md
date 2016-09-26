@@ -5,3 +5,7 @@
 ## Week 3 (12th - 16th): Other than meeting with the group to finish up milestone 5, I didn't do anything this week. 
 
 ## Week 4 (19th - 23rd): Updated the readMe to reflect the new team roster, including some of the folks who helped build the current iteration of the project. 
+
+## Week 5 (26th - 30th): Met with our client as a group, as well as met with Vidal on the 26th. 
+
+## Week 6 (October )
