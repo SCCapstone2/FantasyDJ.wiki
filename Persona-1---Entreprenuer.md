@@ -1,6 +1,0 @@
-![](http://apiaudio.com/img2x/press/press_m_0860_1.jpg)
-
-Red Bedroom records is an private indie record label company which seeks to represent artists and musicians alike. The head label exec for Red Bedroom Records is M.K. O'Connell who has a salary of $200,000 a year including bonuses. He is 37 years old and retrieved a bachelors degree in music technology from Belmont University in Tennessee. Red Bedroom Records hires talent scouts who look for talent. In order to be a successful talent scout, one needs to look for musicians who are likely to produce songs that will perform well in the music scene. The more downloads a song retrieves the more revenue that will be brought in to the company. Incidentally, O'Connell is looking to hire a few more scouts. Luckily a new app titled "Fantasy DJ" came out which has a leaderboard with each users scores.
-
-**GOALS:**  
-To find individuals who excel in forecasting an artist's potential to create popular music, in hopes of hiring talent scouts for their artist and repertoire division.
