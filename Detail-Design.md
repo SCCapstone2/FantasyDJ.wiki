@@ -1,1 +1,0 @@
-![](https://www.facebook.com/photo.php?fbid=10210971112692603&set=a.10210971110292543.1073741828.1197486590&type=3&theater)
