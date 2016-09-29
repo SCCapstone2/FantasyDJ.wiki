@@ -1,5 +1,5 @@
-**September 26, 2016 (Week 4)**
--None.
+**September 26, 2016 (Week 4)**  
+- None.
 
 **September 19, 2016 (Week 3)**  
 
