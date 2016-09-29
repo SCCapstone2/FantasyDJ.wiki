@@ -1,3 +1,6 @@
+**September 26, 2016 (Week 4)**
+-None.
+
 **September 19, 2016 (Week 3)**  
 
 - Met as a group on Friday (September 16) to begin the rough design. I began to draw mine out. 
