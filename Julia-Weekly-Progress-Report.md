@@ -1,3 +1,7 @@
+### Week 5 (Sept 25 - Oct 1)
+
+Met with Steve and Professor Vidal on Monday. Received much more detailed description of app functionality from Steve and some suggestions from Professor Vidal. I redid a more thorough rough design to incorporate these new changes, and also to provide an outline with comments for Sydney to create the detailed design. Continued to play around with Ionic.
+
 ### Week 4 (Sept 18 - 24)
 
 Did not meet as group this week. Finished Ionic tutorial and created simple app. Scheduled meeting with our client, Steve.
