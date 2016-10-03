@@ -8,4 +8,4 @@
 
 ## Week 5 (26th - 30th): Met with our client as a group, as well as met with Vidal on the 26th. 
 
-## Week 6 (October )
+## Week 6 (October 3rd - 7th): Met with my group and continued work on the application. More specifically we began working on milestone 7.
