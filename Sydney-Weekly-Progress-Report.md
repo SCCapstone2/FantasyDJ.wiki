@@ -1,5 +1,6 @@
 **October 3, 2016 (Week 5)**
 - Completed the detailed design for milestone 6 using Adobe Illustrator. I used the Ionic 2 Template as a reference.
+https://github.com/SCCapstone2/FantasyDJ/wiki/Design
 - Worked on studying Ionic 2.
 - Began drafting some basic requirements for the next Milestone.
 
