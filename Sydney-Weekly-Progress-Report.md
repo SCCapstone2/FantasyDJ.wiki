@@ -1,3 +1,8 @@
+**October 3, 2016 (Week 5)**
+- Completed the detailed design for milestone 6 using Adobe Illustrator. I used the Ionic 2 Template as a reference.
+- Worked on studying Ionic 2.
+- Began drafting some basic requirements for the next Milestone.
+
 **September 26, 2016 (Week 4)**  
 - None.
 
