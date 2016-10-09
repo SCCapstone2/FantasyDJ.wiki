@@ -1,3 +1,7 @@
+### Week 6 (Oct 2 - 8)
+Met with Tom and Philip on Monday to start working on requirement milestone. Discussed using Ionic creator, decided we would each chip in to cover the cost in order to use it to set up the basics of the app collaboratively. Explored using firebase. Hurricane Matthew disrupted most of work the rest of week.
+
+
 ### Week 5 (Sept 25 - Oct 1)
 
 Met with Steve and Professor Vidal on Monday. Received much more detailed description of app functionality from Steve and some suggestions from Professor Vidal. I redid a more thorough rough design to incorporate these new changes, and also to provide an outline with comments for Sydney to create the detailed design. Continued to play around with Ionic.
