@@ -1,3 +1,11 @@
+## Oct 9, 2016
+
+Worked on Ionic 2/Firebase tutorial.
+
+## Oct 2, 2016
+
+Reworked personas based on new requirements from client. Researched more wireframing/prototyping tools (JustinMind, Ionic Creator).
+
 ## Sept 25, 2016
 
 Worked on Ionic 2 tutorial. Uploaded sketches for M5. Researched wireframing (Pencil, Axure) and color palette (paletton) tools.
