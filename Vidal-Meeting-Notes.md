@@ -1,10 +1,24 @@
+### Oct 10
+
+Current codebase uses ionic 1. Has been updated to use ionic 2. Will be cleaned up to 
+
+Detailed design looks good. Some ideas:
+
+- running tally of all the points the user has achieved
+- top players board
+
+For next meeting:
+
+- Requirements: will need some more sophisticated features for May.
+- Source control milestone??
+
 ### Sep. 26
 
 Rough designs were done before knowing all the details.
 
 Rough designs are OK, need more details: CRUD, show all the buttons needed.
 
-Current app uses spotify to do a search for songs/artists. 
+Current app uses spotify API to do a search for songs/artists. 
 
 Already using firebase dbase https://www.firebase.com/docs/web/libraries/ionic/guide.html 
 
