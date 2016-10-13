@@ -7,8 +7,8 @@
 **R5)** Ability to share to social media  
 **R6)** Send Messages to other users  
 
-P1) Basic login/identification  
-P2) CRUD for leagues  
-P3) Join a league  
-P4) Draft process       
-P5) Stats and analytics  
+P7) Basic login/identification  
+P8) CRUD for leagues  
+P9) Join a league  
+P10) Draft process       
+P11) Stats and analytics  
