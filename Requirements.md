@@ -1,14 +1,13 @@
 ### Project Requirements
 
-**R1)** Implement a way for users to effectively use the app without signing in (Landing Page)  
-**R2)** Tutorial on how to use the application  
-**R3)** Functional league mechanics (Algorithm for scoring)  
-**R4)** Notifications/Pushing messages users  
-**R5)** Ability to share to social media  
-**R6)** Send Messages to other users  
-
-P7) Basic login/identification  
-P8) CRUD for leagues  
-P9) Join a league  
-P10) Draft process       
-P11) Stats and analytics  
+1. user initially sees landing page
+1. user is offered tutorial on using app
+1. user can login or is identified by phone (P)
+1. CRUD leagues (P)
+1. users can draft songs (P)
+  1. CRUD playlists (P)
+1. users score based on change in number of song plays
+1. view player/league stats (P)
+1. view song play analytics (P)
+1. users receive notifications for wins/losses or required actions
+1. users can share to social media
