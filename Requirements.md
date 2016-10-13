@@ -1,5 +1,3 @@
-### Project Requirements
-
 1. user initially sees landing page
 1. user is offered tutorial on using app
 1. user can login or is identified by phone (P)
