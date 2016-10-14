@@ -9,3 +9,5 @@
 ## Week 5 (26th - 30th): Met with our client as a group, as well as met with Vidal on the 26th. 
 
 ## Week 6 (October 3rd - 7th): Met with my group and continued work on the application. More specifically we began working on milestone 7.
+
+## Week 7 (10th - 14th): Had our meeting with Vidal on the 10th and went over our detailed design for the application. We also discussed ways in which we would more forward both stylistically as well as features that we plan to offer. I wrote up the initial feature list with the input of the rest of the team and added it to the wiki page which was then formatted by Philip.  
