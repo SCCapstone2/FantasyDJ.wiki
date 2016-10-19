@@ -1,3 +1,10 @@
+### Week 8 (Oct 16 - 22)
+Worked on architecture design for Milestone 8. Discussed with Philip how the code to calculate winner and update a league's status would flow. He came across issue while checking out Spotify's API, it only provides popularity score for a song, not the number of plays. I asked our client, Steve, about this and he said we should just use popularity score, however still have to figure out exactly how that will work. 
+
+### Week 7 (Oct 9 - 15)
+Met with Dr. Vidal on Monday and discussed more about the project. We walked him through the detailed design and while he gave positive feedback, he also said we might need to increase our functionality. Fall break.
+
+
 ### Week 6 (Oct 2 - 8)
 Met with Tom and Philip on Monday to start working on requirement milestone. Discussed using Ionic creator, decided we would each chip in to cover the cost in order to use it to set up the basics of the app collaboratively. Explored using firebase. Hurricane Matthew disrupted most of work the rest of week.
 
