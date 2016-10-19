@@ -1,3 +1,7 @@
+## Oct 16, 2016
+
+Helped with formatting requirements document. Continued playing with Ionic 2, TypeScript, Angular 2, and Firebase.
+
 ## Oct 9, 2016
 
 Worked on Ionic 2/Firebase tutorial.
