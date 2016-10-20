@@ -2,4 +2,4 @@
 
 ![](https://cloud.githubusercontent.com/assets/1208865/18931324/ae8f6f64-8599-11e6-8420-0540251cce58.png)
 
-![](https://s21.postimg.org/ofnk8t9qr/screens_2_copy.png)
+![](http://imgur.com/GxQPNMP)
