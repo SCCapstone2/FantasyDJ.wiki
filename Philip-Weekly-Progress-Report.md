@@ -2,7 +2,7 @@
 
 With discussion with team, created UML for Milestone 8 with UMLet and wrote accompanying writeup.
 
-Discovered that Spotify API does not expose play counts, but only a "popularity" score. Posited idea of using Last.fm or YouTube as alternative.
+Discovered that Spotify API does not expose play counts, but only a "popularity" score. Brought up idea of using Last.fm or YouTube as alternative.
 
 ## Oct 16, 2016
 
