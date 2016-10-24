@@ -4,7 +4,7 @@
 1. CRUD leagues (P) (Detailed Design Screen 4)
 1. Draft songs process (P) (Detailed Design Screen 5)
   1. CRUD playlists (P)
-1. users score based on change in number of song plays
+1. users score based on popularity score of song
 1. winner of league determined by score and time limit
 1. view song/player/league analytics (P)
 1. users receive notifications for wins/losses or required actions
