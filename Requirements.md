@@ -1,5 +1,5 @@
-1. user initially sees landing page
-1. user is offered tutorial on using app
+1. user initially sees landing page displaying status of all current leagues
+1. user is offered tutorial on using app if first time opening app
 1. user can login or is identified by phone (P)
 1. CRUD leagues (P)
 1. users can draft songs (P)
@@ -9,3 +9,4 @@
 1. view song play analytics (P)
 1. users receive notifications for wins/losses or required actions
 1. users can share to social media
+1. users can view competitor's Spotify profile and connect (?)
