@@ -1,4 +1,4 @@
-1. user initially sees landing page displaying status of all current leagues (Detailed Design Screen 1 https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design)
+1. user initially sees landing page displaying status of all current leagues [Detailed Design Screen 1](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design)
 1. user is offered tutorial on using app if first time opening app
 1. user can login or is identified by phone (P)
 1. CRUD leagues (P) (Detailed Design Screen 4)
