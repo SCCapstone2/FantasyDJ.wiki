@@ -6,8 +6,7 @@
   1. CRUD playlists (P)
 1. users score based on change in number of song plays
 1. winner of league determined by score and time limit
-1. view player/league stats (P)
-1. view song play analytics (P)
+1. view song/player/league analytics (P)
 1. users receive notifications for wins/losses or required actions
 1. users can share to social media
 1. users can view competitor's Spotify profile and connect (?)
