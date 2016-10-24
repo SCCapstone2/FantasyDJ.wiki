@@ -1,8 +1,8 @@
 1. user initially sees landing page displaying status of all current leagues (Screen 1 https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design)
 1. user is offered tutorial on using app if first time opening app
 1. user can login or is identified by phone (P)
-1. CRUD leagues (P)
-1. users can draft songs (P)
+1. CRUD leagues (P) (Detailed Design Screen 4)
+1. users can draft songs (P) (Detailed Design Screen 5)
   1. CRUD playlists (P)
 1. users score based on change in number of song plays
 1. view player/league stats (P)
