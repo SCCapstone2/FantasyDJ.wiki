@@ -10,4 +10,8 @@
 
 ## Week 6 (October 3rd - 7th): Met with my group and continued work on the application. More specifically we began working on milestone 7.
 
-## Week 7 (10th - 14th): Had our meeting with Vidal on the 10th and went over our detailed design for the application. We also discussed ways in which we would more forward both stylistically as well as features that we plan to offer. I wrote up the initial feature list with the input of the rest of the team and added it to the wiki page which was then formatted by Philip.  
+## Week 7 (10th - 14th): Had our meeting with Vidal on the 10th and went over our detailed design for the application. We also discussed ways in which we would more forward both stylistically as well as features that we plan to offer. I wrote up the initial requirement list with the input of the rest of the team and added it to the wiki page which was then formatted by Philip.  
+
+## Week 8 (17th - 21st): Didn't really do a whole bunch this week. Briefly discussed ideas about how to proceed with the scoring parameter of the competition. 
+
+## Week 9 (24th - 28th): Met with Dr. Vidal on on the 24th and discussed milestone 8 and how to actually implement the UML document into our program. I need to go back and make changes to the requirement page to reflect the minutia of what we are trying to contractually accomplish. 
