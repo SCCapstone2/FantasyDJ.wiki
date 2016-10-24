@@ -1,3 +1,17 @@
+### Oct 24, 2016
+
+Prototype requirements: look good, but need to use Spotify API.
+
+Requirements: see [#22](../issues/22)[#23](../issues/23)
+
+Architecture looks great.
+
+For next meeting:
+
+- Discuss Requirements??
+- source control milestone
+- demo
+
 ### Oct 10
 
 Current codebase uses ionic 1. Has been updated to use ionic 2. Will be cleaned up to 
