@@ -1,5 +1,5 @@
 ### Week 8 (Oct 16 - 22)
-Worked on architecture design for Milestone 8. Discussed with Philip how the code to calculate winner and update a league's status would flow. He came across issue while checking out Spotify's API, it only provides popularity score for a song, not the number of plays. I asked our client, Steve, about this and he said we should just use popularity score, however still have to figure out exactly how that will work. 
+Worked on architecture design for Milestone 8. Discussed with Philip how the code to calculate winner and update a league's status would flow. He came across issue while checking out Spotify's API, it only provides popularity score for a song, not the number of plays. I asked our client, Steve, about this and he said we should just use popularity score, however still have to figure out exactly how that will work. Worked some more on requirements document before Monday meeting with Vidal.
 
 ### Week 7 (Oct 9 - 15)
 Met with Dr. Vidal on Monday and discussed more about the project. We walked him through the detailed design and while he gave positive feedback, he also said we might need to increase our functionality. Fall break.
