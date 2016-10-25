@@ -1,7 +1,26 @@
+**October 24, 2016 (Week 8)**
+- Met as a group to discuss the next Milestone and to make a clear plan to start programming. 
+
+- Met with Dr. Vidal.
+
+- Planned a future meeting to meet with our client.
+
+**October 17, 2016 (Week 7)**
+- Collaborated with group about ideas to determine a winner on the game. We recently realized that we cannot get the play counts from Spotify. This makes choosing a clear winner for a round more difficult. Incidentally we will have to determine a new winner.
+
+- Looked at Spotify API.
+
+**October 10, 2016 (Week 6)**
+- Watched Firebase tutorial, as it was discussed that it may be used in the App.
+
+- Met as a group on Friday (October 8) to discuss the next milestone.
+
 **October 3, 2016 (Week 5)**
 - Completed the detailed design for milestone 6 using Adobe Illustrator. I used the Ionic 2 Template as a reference.
 https://github.com/SCCapstone2/FantasyDJ/wiki/Design
+
 - Worked on studying Ionic 2.
+
 - Began drafting some basic requirements for the next Milestone.
 
 **September 26, 2016 (Week 4)**  
