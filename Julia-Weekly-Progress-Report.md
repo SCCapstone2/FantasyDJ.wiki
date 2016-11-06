@@ -1,3 +1,9 @@
+### Week 10 (Oct 30 - Nov 5)
+Met with Tom and Phillip to get our code repository fixed and we all cloned the master and pulled and pushed changes. We can also all build the project. 
+
+### Week 9 (Oct 23 - 29)
+Met with Vidal on Monday. We need to add more details to our requirements but he liked our architecture design. Met with client, Steve, who explained how we should use popularity score.
+
 ### Week 8 (Oct 16 - 22)
 Worked on architecture design for Milestone 8. Discussed with Philip how the code to calculate winner and update a league's status would flow. He came across issue while checking out Spotify's API, it only provides popularity score for a song, not the number of plays. I asked our client, Steve, about this and he said we should just use popularity score, however still have to figure out exactly how that will work. Worked some more on requirements document before Monday meeting with Vidal.
 
