@@ -1,3 +1,8 @@
+### Nov 7, 2016
+
+Demo: webapp comes up. Basic app.
+
+
 ### Oct 24, 2016
 
 Prototype requirements: look good, but need to use Spotify API.
