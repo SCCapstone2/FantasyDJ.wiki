@@ -1,3 +1,13 @@
+**November 7, 2016 (Week 10)**
+- Completed the source control requirements.
+
+- Continued editing the detailed design.
+
+- Met with Dr. Vidal.
+
+**October 31, 2016 (Week 9)**
+- Continued editing the detailed design to incorporate recent changes.
+
 **October 24, 2016 (Week 8)**
 - Met as a group to discuss the next Milestone and to make a clear plan to start programming. 
 
