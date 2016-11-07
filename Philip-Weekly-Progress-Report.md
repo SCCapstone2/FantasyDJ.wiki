@@ -1,3 +1,11 @@
+## Nov 6, 2016
+
+Continued to assist other group members on Milestone 9.
+
+## Oct 30, 2016
+
+Met with most of group to start work on Milestone 9.
+
 ## Oct 23, 2016
 
 With discussion with team, created UML for Milestone 8 with UMLet and wrote accompanying writeup.
