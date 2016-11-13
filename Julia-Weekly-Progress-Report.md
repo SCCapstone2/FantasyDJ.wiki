@@ -1,5 +1,5 @@
 ### Week 11 (Nov 6 - 12)
-Met with Professor Vidal on Monday. Began developing in earnest. I created firebase database and connected it to the app. Wrote code to list all of a user's leagues on their home page. Clicking on a league name takes you to a detailed page with more info. Working on the create a league page. 
+Met with Professor Vidal on Monday. Began developing in earnest. I created firebase database and connected it to the app using AngularFire2. Wrote code to list all of a user's leagues on their home page. Clicking on a league name takes you to a detailed page with more info. Working on the create a league page. Still learning Github workflow which is slowing me down. Had to handle a bunch of conflicts from merging. 
 
 ### Week 10 (Oct 30 - Nov 5)
 Met with Tom and Phillip to get our code repository fixed and we all cloned the master and pulled and pushed changes. We can also all build the project. 
