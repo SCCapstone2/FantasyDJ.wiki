@@ -1,3 +1,6 @@
+**November 14, 2016 (Week 11)**
+- Began working on the theme of the app (visual aspects).
+
 **November 7, 2016 (Week 10)**
 - Completed the source control requirements.
 
