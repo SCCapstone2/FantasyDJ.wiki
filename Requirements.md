@@ -5,9 +5,9 @@
 1. user can login via spotify OAuth (P)
     1. user profile is created in database if it does not already exist
 1. CRUD leagues (P) [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
-    1. Create league screen asks for name and opponent to invite
+    1. Create league screen asks for name and opponent to invite (P)
     1. Sends invite notification to opponent
-    1. Adds league to database
+    1. Adds league to database (P)
 1. Draft songs process (P) [Detailed Design Screen 5](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-5)
   1. CRUD playlists (P)
 1. users score based on popularity score of song
