@@ -1,3 +1,11 @@
+## Nov 20, 2016
+
+Worked on AngularFire2 providers for users and leagues.
+
+## Nov 13, 2016
+
+After much failure while attempting to use outside libraries, implemented my own angular provider for Spotify and its OAuth.
+
 ## Nov 6, 2016
 
 Continued to assist other group members on Milestone 9.
