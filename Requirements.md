@@ -2,7 +2,8 @@
     1. Search database for all leagues where User is a player and display
     1. Each is clickable and takes user to details page for league
 1. user is offered tutorial on using app if first time opening app
-1. user can login or is identified by phone (P)
+1. user can login via spotify OAuth (P)
+    1. user profile is created in database if it does not already exist
 1. CRUD leagues (P) [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
     1. Create league screen asks for name and opponent to invite
     1. Sends invite notification to opponent
