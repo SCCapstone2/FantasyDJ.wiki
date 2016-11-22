@@ -2,11 +2,11 @@
 
 Link to all [detailed designs](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design)
 
+1. user can login via Spotify OAuth (P)
+    1. user profile is created in database if it does not already exist (P)
 1. user initially sees landing page displaying status of all current leagues [Detailed Design Screen 1](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-1)
     1. Search Firebase database using AngularFire2 for all leagues where User is a player and display (P)
     1. Each is clickable and takes user to details page for league using Ionic navigation (P)
-1. user can login via Spotify OAuth (P)
-    1. user profile is created in database if it does not already exist (P)
 1. CRUD leagues [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
     1. Create league screen asks for name and opponent to invite (P)
     1. Sends invite notification to opponent
