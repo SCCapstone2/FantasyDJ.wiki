@@ -1,14 +1,16 @@
 1. user initially sees landing page displaying status of all current leagues [Detailed Design Screen 1](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-1)
-    1. Search database for all leagues where User is a player and display
-    1. Each is clickable and takes user to details page for league
+    1. Search database for all leagues where User is a player and display (P)
+    1. Each is clickable and takes user to details page for league (P)
 1. user is offered tutorial on using app if first time opening app
 1. user can login via spotify OAuth (P)
-    1. user profile is created in database if it does not already exist
-1. CRUD leagues (P) [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
+    1. user profile is created in database if it does not already exist (P)
+1. CRUD leagues [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
     1. Create league screen asks for name and opponent to invite (P)
     1. Sends invite notification to opponent
-    1. Adds league to database (P)
-1. Draft songs process (P) [Detailed Design Screen 5](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-5)
+    1. Add league to database (P)
+    1. Delete button removes league from database (both ways) (P)
+1. Search for music using Spotify API (P)
+1. Draft songs process [Detailed Design Screen 5](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-5)
   1. CRUD playlists (P)
 1. users score based on popularity score of song
 1. winner of league determined by score and time limit
