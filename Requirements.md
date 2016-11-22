@@ -15,6 +15,9 @@ Link to all [detailed designs](https://github.com/SCCapstone2/FantasyDJ/wiki/Det
 1. Search for music using Spotify API (P)
 1. Draft songs process [Detailed Design Screen 5](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-5)
   1. CRUD playlists (P)
+  1. Notify users when draft is occurring
+  1. Give user 2 minutes to pick each of 3 songs in playlist
+  1. Error message if user tries to pick song already on the other player's playlist
 1. users score based on popularity score of song
 1. winner of league determined by score and time limit
 1. view song/player/league analytics 
