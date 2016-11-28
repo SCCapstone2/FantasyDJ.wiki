@@ -1,3 +1,7 @@
+## Nov 27, 2016
+
+Created basic search functionality.
+
 ## Nov 20, 2016
 
 Worked on AngularFire2 providers for users and leagues.
