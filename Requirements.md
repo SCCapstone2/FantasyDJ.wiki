@@ -4,8 +4,8 @@ Link to all [detailed designs](https://github.com/SCCapstone2/FantasyDJ/wiki/Det
 
 1. user can login via Spotify OAuth (P)
     1. user profile is created in database if it does not already exist (P)
-1. user initially sees landing page displaying status of all current leagues [Detailed Design Screen 1](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-1)
-    1. Search Firebase database using AngularFire2 for all leagues where User is a player and display (P)
+1. user initially sees landing page displaying all current leagues [Detailed Design Screen 1](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-1)
+    1. Search Firebase database using AngularFire2 for all leagues where user is a player and display (P)
     1. Each is clickable and takes user to details page for league using Ionic navigation (P)
 1. CRUD leagues [Detailed Design Screen 4](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-4)
     1. Create league screen asks for name and opponent to invite (P)
@@ -15,6 +15,9 @@ Link to all [detailed designs](https://github.com/SCCapstone2/FantasyDJ/wiki/Det
 1. Search for music using Spotify API (P)
 1. Draft songs process [Detailed Design Screen 5](https://github.com/SCCapstone2/FantasyDJ/wiki/Detailed-Design#screen-5)
   1. CRUD playlists (P)
+    1. From players detail page, button to add song to playlist goes to search page (P)
+    1. Select song from search, adds it to user's playlist in league in db (P)
+    1. Display all songs in a playlist on player details page (P)
   1. Notify users when draft is occurring
   1. Give user 2 minutes to pick each of 3 songs in playlist
   1. Error message if user tries to pick song already on the other player's playlist
