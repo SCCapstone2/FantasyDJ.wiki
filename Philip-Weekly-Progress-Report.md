@@ -1,6 +1,6 @@
 ## Nov 27, 2016
 
-Created basic search functionality.
+Created basic search page.
 
 ## Nov 20, 2016
 
