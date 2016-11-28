@@ -1,3 +1,7 @@
+### Nov 28, 2016
+
+Demo: looks like all requirements have been met.
+
 ### Nov 7, 2016
 
 Demo: webapp comes up. Basic app.
