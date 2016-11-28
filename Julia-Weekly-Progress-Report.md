@@ -1,3 +1,6 @@
+### Week 13 (Nov 20 - 27)
+Created playlist functionality, built off of search function Philip built. From player details page, can click to add new song to a playlist. Currently adds song to user in league and adds song to song table. Also, changed player's league page to display songs. 
+
 ### Week 12 (Nov 13 - 19)
 Worked on getting only a user's leagues to show up on home screen. Had to spend a lot of time working on figuring out AngularFire2. Ended up being able to use providers that Philip wrote. Finished create league page functionality. Going to work on create playlist next.
 
