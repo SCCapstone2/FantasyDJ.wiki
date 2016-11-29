@@ -18,8 +18,22 @@ Leagues
       * `<songId6>: true`
 
 Songs
-* `<songId1>:` *spotify songId*
+* `<songId1>:` *spotify track id*
   * `artist: "Song 1 Artist"`
   * `name: "Song 1"`
   * `leagues:` *leagues that have this song in a playlist*
     * `<leagueId2>: true`
+
+UserProfiles
+* `<userId1>:` *spotify user id*
+  * `dateCreated: "2016-11-17T17:16:58.145Z"`
+  * `leagues:`
+    * `<leagueId1>: true`
+    * `<leagueId2>: true`
+* `<userId2>:`
+  * `dateCreated: "2016-11-17T17:16:58.145Z"`
+  * `leagues:`
+    * `<leagueId1>: false` *invited to league*
+    * `<leagueId2>: true`
+* `<userId3>:` *newly created user*
+  * `dateCreated: "2016-11-17T17:16:58.145Z"`
