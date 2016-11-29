@@ -16,3 +16,10 @@ Leagues
       * `<songId2>: true`
       * `<songId4>: true`
       * `<songId6>: true`
+
+Songs
+* `<songId1>:` *spotify songId*
+  * `artist: "Song 1 Artist"`
+  * `name: "Song 1"`
+  * `leagues:` *leagues that have this song in a playlist*
+    * `<leagueId2>: true`
