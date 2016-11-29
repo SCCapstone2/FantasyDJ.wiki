@@ -1,6 +1,6 @@
 ## Nov 27, 2016
 
-Created basic search page.
+Created search page that retrieves tracks from Spotify API and displays basic song info.
 
 ## Nov 20, 2016
 
