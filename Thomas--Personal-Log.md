@@ -15,3 +15,13 @@
 ## Week 8 (17th - 21st): Didn't really do a whole bunch this week. Briefly discussed ideas about how to proceed with the scoring parameter of the competition. 
 
 ## Week 9 (24th - 28th): Met with Dr. Vidal on on the 24th and discussed milestone 8 and how to actually implement the UML document into our program. I need to go back and make changes to the requirement page to reflect the minutia of what we are trying to contractually accomplish. 
+
+## Week 10 (31st - 4th): Met with the group and successfully downloaded and built the project. From here I laid out a basic look of the project, which consisted of a grid to contain all of the necessary elements on the homepage. 
+
+## Week 11 (7th - 11th): Met with Vidal and discussed how we were actually going to move forward with the creation of the project as we are behind other groups. I was tasked with working on the search functionality. 
+
+## Week 12 (14th - 18th): I seem to be having trouble with getting github to work correctly, at times it works exactly as intended and others it has required me to wipe the slate clean and create another clone because I cannot for the life of me figure out what I did wrong. Partially assisted Philip in the creation of the search functionality. 
+
+## Week 13 (21st - 25th): Did not get much done as I was traveling out of town for thanksgiving as well as being sick for the majority of the week. However, I did make minor changes to the overall look of the project by changing the look how we things were done on the home screen. 
+
+## Week 14 (28th - 3rd): Missed the meeting with Dr. Vidal due to being quite sick. Have still not made much progress. 
