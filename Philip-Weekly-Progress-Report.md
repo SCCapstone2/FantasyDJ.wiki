@@ -1,3 +1,7 @@
+## Dec 4, 2016
+
+Fixed some bugs.
+
 ## Nov 27, 2016
 
 Created search page that retrieves tracks from Spotify API and displays basic song info on Ionic cards.
