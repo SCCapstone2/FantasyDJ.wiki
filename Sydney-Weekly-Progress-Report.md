@@ -1,3 +1,14 @@
+**December 5, 2016 (Week 14)**
+- Prepared for Demo Day.
+
+**November 28, 2016 (Week 13)**
+- Designed an icon, splash screen, and header for the application.
+
+**November 21, 2016 (Week 12)**
+- Met with Dr. Vidal to discuss what needed to be completed prior to Demo Day.
+
+- Continued working on the theme of the app.
+
 **November 14, 2016 (Week 11)**
 - Began working on the theme of the app (visual aspects).
 
