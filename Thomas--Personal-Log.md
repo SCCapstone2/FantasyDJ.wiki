@@ -25,3 +25,6 @@
 ## Week 13 (21st - 25th): Did not get much done as I was traveling out of town for thanksgiving as well as being sick for the majority of the week. However, I did make minor changes to the overall look of the project by changing the look how we things were done on the home screen. 
 
 ## Week 14 (28th - 3rd): Missed the meeting with Dr. Vidal due to being quite sick. Have still not made much progress. 
+
+
+## Week 15 (5th - 9th): Last week of classes. We presented at demo day and did pretty well. I'm excited to continue working on the app over the break and into the new semester. 
