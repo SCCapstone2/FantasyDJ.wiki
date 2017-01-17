@@ -4,6 +4,7 @@ For next meeting:
 
 - Look into testing frameworks.
 - Start adding Features for Beta
+- Demo. Do a demo at every meeting this semester.
 
 ### Nov 28, 2016
 
