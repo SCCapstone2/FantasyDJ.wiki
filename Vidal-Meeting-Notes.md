@@ -1,3 +1,10 @@
+### Jan 17, 2017
+
+For next meeting:
+
+- Look into testing frameworks.
+- Start adding Features for Beta
+
 ### Nov 28, 2016
 
 Demo: looks like all requirements have been met.
