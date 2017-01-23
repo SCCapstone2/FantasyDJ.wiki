@@ -1,7 +1,7 @@
 ### Week 15 ( Jan 15 - 22 )
 Met with Vidal for first time of the semester on Tuesday. Met briefly with group afterwards. I added issues for the remaining functions and linked them to the beta release milestone. Philip is going to work on the housekeeping function, and I am working on an issue remaining from last semester to fix how songs are added to the db. Right now they are being duplicated. Tom and Sydney said they would work on determining the scores.
 
--------------------------------------- Winter Break -------------------------------------------------------------------
+-------------------------------------- Winter Break ----------------------------------------------------------
 
 ### Week 14 (Nov 28 - Dec 1)
 Met with Vidal on Monday who said we had all the functionality we needed. Met as a group to create slides and practice presentation.
