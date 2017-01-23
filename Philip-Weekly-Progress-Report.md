@@ -1,3 +1,9 @@
+## Jan 23, 2017
+
+Worked on housekeeping process. Decided to use python since it would be running independently of the phone app, and Ionic code, despite using standard web development tools, is not easily refactorable for use simultaneously inside and out of a project.
+
+***
+
 ## Dec 4, 2016
 
 Fixed some bugs.
