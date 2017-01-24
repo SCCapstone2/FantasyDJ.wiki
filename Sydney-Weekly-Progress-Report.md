@@ -1,4 +1,11 @@
-**___________________________________________________________________________________**
+**January 24, 2016 (Week 1)**
+- After a long winter break, we met as a group prior to a meeting with Dr. Vidal. We were able to discuss goals for the semester, figure out when we need everything to be completed, and we assigned specific tasks to each team member.
+
+- Vidal went over deadlines for the group and his expectations for the semester.
+
+- Researched testing methods.
+
+**______________________________________________________________________________________**
 
 **December 5, 2016 (Week 14)**
 - Prepared for Demo Day.
