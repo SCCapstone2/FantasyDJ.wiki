@@ -28,3 +28,9 @@
 
 
 ## Week 15 (5th - 9th): Last week of classes. We presented at demo day and did pretty well. I'm excited to continue working on the app over the break and into the new semester. 
+
+---------------- Semester 2 ------------------------------
+
+## Week 1 (January 16th - 20th): Met with Vidal for the first time this semester and briefly discussed some plans for how we are going to move forward.  
+
+## Week 2 (January 23rd - 27th): Met with my group on the 24th to work on the project as a team. Sydney and I are working on getting the scoring for users. 
