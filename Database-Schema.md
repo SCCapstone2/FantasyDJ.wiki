@@ -24,6 +24,12 @@ Songs
   * `leagues:` *leagues that have this song in a playlist*
     * `<leagueId2>: true`
 
+SongStats
+* `<songStatId1>:` *generated on push*
+  * `date: "2016-01-01"`
+  * `songId: "<songId1>"`
+  * `popularity: 70`
+
 UserProfiles
 * `<userId1>:` *spotify user id*
   * `dateCreated: "2016-11-17T17:16:58.145Z"`
