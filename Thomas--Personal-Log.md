@@ -33,4 +33,4 @@
 
 ## Week 1 (January 16th - 20th): Met with Vidal for the first time this semester and briefly discussed some plans for how we are going to move forward.  
 
-## Week 2 (January 23rd - 27th): Met with my group on the 24th to work on the project as a team. Sydney and I are working on getting the scoring for users. 
+## Week 2 (January 23rd - 27th): Met with my group on the 24th to work on the project as a team. Sydney and I are working on getting the scoring for users. I worked on getting the email from the spotify object that is returned when logging in and then adding it to the database for validation purposes. 
