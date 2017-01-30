@@ -1,3 +1,9 @@
+## Jan 30, 2017
+
+Continued work on housekeeping process, which uses Spotipy and Pyrebase. It now runs as a cron job daily and saves popularity scores from Spotify for all songs being used in league playlists.
+
+Began working on testing, which, for Ionic 2, is not yet well-documented. The only resource for this is a single blog post that shows how to use angular2-cli and karma.
+
 ## Jan 23, 2017
 
 Worked on housekeeping process. Decided to use python since it would be running independently of the phone app, and Ionic code, despite using standard web development tools, is not easily refactorable for use simultaneously inside and out of a project.
