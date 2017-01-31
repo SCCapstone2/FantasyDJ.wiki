@@ -1,8 +1,6 @@
 ### Jan 31, 2017
 
-Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. Might want to just use jasmine.
-
-And casper.js for behavior testing.
+Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. Might want to just use jasmine. And casper.js for behavior testing. See [Testing Milestone](https://cse.sc.edu/capstone/milestone/testing) for links.
 
 Added some validation to team creation form.
 
