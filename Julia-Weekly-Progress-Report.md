@@ -1,3 +1,6 @@
+### Week 16 ( Jan 23 - Jan 30)
+Met with group on Tuesday afternoon. I cleaned out the database from all previous testing in order to test the add song functionality. Adding a song that was already in the database was now working, but adding a new song had a bug. Found and fixed the bug and finally merged that branch to master. Began creating sample data visualization for the analytics after a league ends. 
+
 ### Week 15 ( Jan 15 - 22 )
 Met with Vidal for first time of the semester on Tuesday. Met briefly with group afterwards. I added issues for the remaining functions and linked them to the beta release milestone. Philip is going to work on the housekeeping function, and I am working on an issue remaining from last semester to fix how songs are added to the db. Right now they are being duplicated. Tom and Sydney said they would work on determining the scores.
 
