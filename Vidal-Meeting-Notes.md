@@ -9,6 +9,7 @@ Added some validation to team creation form.
 For next meeting:
 - show me an automated test running: unit, behavioral
 - More beta features. At least one for each page in the app.
+- demo should be on Android
 
 ### Jan 17, 2017
 
