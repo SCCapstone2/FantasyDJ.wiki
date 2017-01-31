@@ -1,6 +1,8 @@
 ### Jan 31, 2017
 
-Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. Might want to just use jasmine. And casper.js for behavior testing. See [Testing Milestone](https://cse.sc.edu/capstone/milestone/testing) for links.
+Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. I am not requiring people to use Mocking frameworks. You can just stick to testing the few functions that do not require mock objects. Of course, if you want to use mock objects that is a plus.
+
+You might want to just use jasmine and casper.js for behavior testing. See [Testing Milestone](https://cse.sc.edu/capstone/milestone/testing) for links.
 
 Added some validation to team creation form.
 
