@@ -1,3 +1,15 @@
+### Jan 31, 2017
+
+Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. Might want to just use jasmine.
+
+And casper.js for behavior testing.
+
+Added some validation to team creation form.
+
+For next meeting:
+- show me an automated test running: unit, behavioral
+- More beta features. At least one for each page in the app.
+
 ### Jan 17, 2017
 
 For next meeting:
