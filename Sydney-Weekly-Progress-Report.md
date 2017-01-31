@@ -1,4 +1,9 @@
-**January 24, 2016 (Week 1)**
+**January 31, 2017 (Week 2)**
+- Began working on the push notifications for the application. The user will be notified when they are invited to join a new league, when the draft process is ready, and once the league ends.
+
+- Started looking in to a scoring algorithm to determine the winner of the league.
+
+**January 24, 2017 (Week 1)**
 - After a long winter break, we met as a group prior to a meeting with Dr. Vidal. We were able to discuss goals for the semester, figure out when we need everything to be completed, and we assigned specific tasks to each team member.
 
 - Vidal went over deadlines for the group and his expectations for the semester.
