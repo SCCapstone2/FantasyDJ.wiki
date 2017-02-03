@@ -1,3 +1,3 @@
-We are using Karma and Jasmine to run our tests. The tests are located throughout the code (*.spec.ts) and are collected by Karma and run via the main [test.ts](https://github.com/SCCapstone2/FantasyDJ/blob/master/src/test.ts), as described in [karma.conf.js](https://github.com/SCCapstone2/FantasyDJ/blob/master/karma.conf.js). 
+We are using Karma and Jasmine to run our tests. The tests are located throughout the code (*.spec.ts) and are collected by Karma and run using Jasmine via the main [test.ts](https://github.com/SCCapstone2/FantasyDJ/blob/master/src/test.ts), as described in [karma.conf.js](https://github.com/SCCapstone2/FantasyDJ/blob/master/karma.conf.js). 
 
 To run, make sure that all necessary dependencies are installed via npm and then run `npm test`.
