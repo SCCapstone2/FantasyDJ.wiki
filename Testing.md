@@ -2,6 +2,6 @@ We are using Karma and Jasmine to run our tests. The tests are located throughou
 
 As of Feb 3, there are three spec files: [about.spec.ts](https://github.com/SCCapstone2/FantasyDJ/blob/master/src/pages/about/about.spec.ts), [home.spec.ts](https://github.com/SCCapstone2/FantasyDJ/blob/master/src/pages/home/home.spec.ts), and [song-provider.spec.ts](https://github.com/SCCapstone2/FantasyDJ/blob/master/src/providers/song-provider.spec.ts)
 
-There are also files for mock services in the [providers](https://github.com/SCCapstone2/FantasyDJ/tree/master/src/providers) package, clearly indicated in the pattern `*.mock.ts`.
+There are also files for mock services in the [providers](https://github.com/SCCapstone2/FantasyDJ/tree/master/src/providers) package, clearly indicated with the pattern `*.mock.ts`.
 
 To run, make sure that all necessary dependencies are installed via npm and then run `npm test`.
