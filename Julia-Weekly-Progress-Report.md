@@ -1,3 +1,6 @@
+### Week 17 ( Jan 31 - Feb 5) 
+Met with Vidal on Tuesday morning. Switched from working on data visualization to draft process as I determined it was of higher priority. Spent a lot of time working on one strategy that should work but does not because of the asynchronous nature of firebase. Firebase and angular make things that should be simple very difficult. Started a different strategy. Found a bug with adding songs, that I also need to fix. 
+
 ### Week 16 ( Jan 23 - Jan 30)
 Met with group on Tuesday afternoon. I cleaned out the database from all previous testing in order to test the add song functionality. Adding a song that was already in the database was now working, but adding a new song had a bug. Found and fixed the bug and finally merged that branch to master. Began creating sample data visualization for the analytics after a league ends. 
 
