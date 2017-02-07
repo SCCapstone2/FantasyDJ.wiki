@@ -1,3 +1,10 @@
+**February 6, 2017 (Week 3)**
+- Completed the addition of push notifications for the app using Firebase Cloud Messaging. Most applications ask the user for permission to receive push notifications...almost completed the permission. 
+
+- Completed the invitation for a new user when another user adds them to a new league.
+
+- Continued working on the scoring algorithm in order to determine the winner of the league.
+
 **January 31, 2017 (Week 2)**
 - Began working on the push notifications for the application. The user will be notified when they are invited to join a new league, when the draft process is ready, and once the league ends.
 
