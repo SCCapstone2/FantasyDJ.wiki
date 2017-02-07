@@ -1,3 +1,7 @@
+## Feb 6, 2017
+
+Worked on tests, continuing on with the suggestions from the scant resources about testing Ionic 2 projects, using Karma and Jasmine. Also helped figure out issue about adding duplicate songs the database when adding songs to leagues.
+
 ## Jan 30, 2017
 
 Continued work on housekeeping process, which uses Spotipy and Pyrebase. It now runs as a cron job daily and saves popularity scores from Spotify for all songs being used in league playlists.
