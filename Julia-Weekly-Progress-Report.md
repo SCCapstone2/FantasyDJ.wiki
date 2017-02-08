@@ -1,7 +1,10 @@
-### Week 17 ( Jan 31 - Feb 5) 
+### Week 18 ( Feb 6 - 12 )
+Philip came up with solution to problem I was having with adding songs. Was able to alter the parts of the draft process I had already completed to work with his solution, and I built the rest on top of it. Users now take turns to pick songs, are limited to three songs per league, and cannot choose a song already in the league. 
+
+### Week 17 ( Jan 31 - Feb 5 ) 
 Met with Vidal on Tuesday morning. Switched from working on data visualization to draft process as I determined it was of higher priority. Spent a lot of time working on one strategy that should work but does not because of the asynchronous nature of firebase. Firebase and angular make things that should be simple very difficult. Started a different strategy. Found a bug with adding songs, that I also need to fix. 
 
-### Week 16 ( Jan 23 - Jan 30)
+### Week 16 ( Jan 23 - Jan 30 )
 Met with group on Tuesday afternoon. I cleaned out the database from all previous testing in order to test the add song functionality. Adding a song that was already in the database was now working, but adding a new song had a bug. Found and fixed the bug and finally merged that branch to master. Began creating sample data visualization for the analytics after a league ends. 
 
 ### Week 15 ( Jan 15 - 22 )
