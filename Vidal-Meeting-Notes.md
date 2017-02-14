@@ -1,3 +1,19 @@
+### Feb 14, 2017
+
+Can run karma tests: unit+behavior.
+
+Tests are in *.spec.ts files.
+
+Demo: can add other player to league, gets push notifications, start league game.
+
+For beta release, set the game duration to 1 day, so we can test it.
+
+Looks really good.
+
+For next meeting:
+
+- demo
+
 ### Jan 31, 2017
 
 Using [karma](https://karma-runner.github.io/1.0/index.html) which appears to be a test runner. Not needed for this class. I am not requiring people to use Mocking frameworks. You can just stick to testing the few functions that do not require mock objects. Of course, if you want to use mock objects that is a plus.
