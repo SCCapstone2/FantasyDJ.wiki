@@ -1,3 +1,9 @@
+## Feb 13, 2017
+
+Continued refactor work on housekeeping process and added daily calculation of points.
+
+Also created a web service in Flask to allow authentication with Ionic Cloud so that push notifications could can be received.
+
 ## Feb 6, 2017
 
 Worked on tests, continuing on with the suggestions from the scant resources about testing Ionic 2 projects, using Karma and Jasmine. Also helped figure out issue about adding duplicate songs the database when adding songs to leagues.
