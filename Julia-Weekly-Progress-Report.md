@@ -1,3 +1,6 @@
+### Week 19 ( Feb 13 - Feb 19)
+Meeting with Vidal went well. We were able to show him the draft process and basic push notification. I spent week working on pulling daily scores for songs from the database and converting them to scores for each song in a playlist and then for each user in a league. Currently have it so that correct scores are being displayed on the page, but not in the right place. Need to figure out how to merge the two observable arrays. Slow progress as I have the flu. Also, Sydney quit the project this week.
+
 ### Week 18 ( Feb 6 - 12 )
 Philip came up with solution to problem I was having with adding songs. Was able to alter the parts of the draft process I had already completed to work with his solution, and I built the rest on top of it. Users now take turns to pick songs, are limited to three songs per league, and cannot choose a song already in the league. 
 
