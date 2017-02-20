@@ -1,3 +1,9 @@
+## Feb 20, 2017
+
+Added sending of push notifications for league invites and turns via Ionic Cloud's web API. Also added starting of league once all songs have been picked. Extended Tom's code and added artwork to search results and opponent playlists.
+
+Added unit tests to housekeeping process using pytest and managed to use them to fix some bugs. Worked toward determining winners and sending push notifications for results.
+
 ## Feb 13, 2017
 
 Continued refactor work on housekeeping process and added daily calculation of points.
