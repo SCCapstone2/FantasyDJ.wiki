@@ -1,4 +1,7 @@
-### Week 19 ( Feb 13 - Feb 19)
+### Week 20 ( Feb 20 - 26 )
+Met up with Philip to work on merging observable arrays. Ended up coming up with a totally different solution to displaying scores by calling functions from within the template instead. Was able to get all scores displaying and add icons on the league page to show whether user is currently winning or losing. 
+
+### Week 19 ( Feb 13 - Feb 19 )
 Meeting with Vidal went well. We were able to show him the draft process and basic push notification. I spent week working on pulling daily scores for songs from the database and converting them to scores for each song in a playlist and then for each user in a league. Currently have it so that correct scores are being displayed on the page, but not in the right place. Need to figure out how to merge the two observable arrays. Slow progress as I have the flu. Also, Sydney quit the project this week.
 
 ### Week 18 ( Feb 6 - 12 )
