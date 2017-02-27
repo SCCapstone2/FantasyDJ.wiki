@@ -1,3 +1,7 @@
+## Feb 27, 2017
+
+Used some basic Ionic styling to make the app look more like an app. Added a SongStat provider so that SongStats can be added directly from the app when songs are added to a league. Fixed a bug in Spotify search where a bad character would make it stop working until the app was restarted.
+
 ## Feb 20, 2017
 
 Added sending of push notifications for league invites and turns via Ionic Cloud's web API. Also added starting of league once all songs have been picked. Extended Tom's code and added artwork to search results and opponent playlists.
