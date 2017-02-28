@@ -29,7 +29,7 @@
 
 ## Week 15 (5th - 9th): Last week of classes. We presented at demo day and did pretty well. I'm excited to continue working on the app over the break and into the new semester. 
 
----------------- Semester 2 ------------------------------
+# **---------------- Semester 2 ------------------------------**
 
 ## Week 1 (January 16th - 20th): Met with Vidal for the first time this semester and briefly discussed some plans for how we are going to move forward.  
 
@@ -39,4 +39,8 @@
 
 ## Week 4 (Feb 5th-10th): I didn't get a whole bunch done this week. I added the album artwork to the player details page.
 
-## Week 5 (Feb 13th-17th): 
+## Week 5 (Feb 13th-17th): Worked on making album artwork actually look good as well as started looking into previewing songs from spotify.
+
+## Week 6 (Feb 20th-24th): Successfully got a song to preview, however I am having issues getting it to do it dynamically. 
+
+## Week 7 (Feb 27th-3rd): 
