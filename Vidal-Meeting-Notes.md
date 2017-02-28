@@ -1,3 +1,11 @@
+### Feb 28, 2017
+
+Demo: creating leagues, adding songs, showing analytics works.
+
+Tom did not attend.
+
+Will add special league names for which random data will be generated. Add the info about how this works on the Beta Release.
+
 ### Feb 14, 2017
 
 Can run karma tests: unit+behavior.
