@@ -28,9 +28,9 @@
 
 
 ## Week 15 (5th - 9th): Last week of classes. We presented at demo day and did pretty well. I'm excited to continue working on the app over the break and into the new semester. 
+ 
 
-
-
+ 
 
 # **---------------- Semester 2 ---------------------**
 
