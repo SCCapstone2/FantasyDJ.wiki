@@ -46,4 +46,8 @@
 
 ## Week 6 (Feb 20th-24th): Successfully got a song to preview, however I am having issues getting it to do it dynamically. 
 
-## Week 7 (Feb 27th-3rd): 
+## Week 7 (Feb 27th-3rd): Got song preview to work both inside of our application, as well as taking the user to a spotify page where the preview will play. Also fixed the album artwork issue where it would display the artwork for the last song in the stack. 
+
+## Week 8 (March 6th - 10th): Spring Break
+
+## Week 9 (March 13th - 17th):
