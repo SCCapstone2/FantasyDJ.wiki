@@ -1,3 +1,9 @@
+### Week 22 ( Mar 6 - 13 )
+Spring break.
+
+### Week 21 ( Feb 27 - Mar 5 )
+Met with Vidal on Tuesday who suggested we add the option to create a testing league that would generate fake data and immediately determine a winner. This solved the problem of leagues with different lengths of days. I worked on updating pages based on whether the league is over and displaying the winner. I also changed the icons on the home page and added a chart to the analytics page to display score changes by day.
+
 ### Week 20 ( Feb 20 - 26 )
 Met up with Philip to work on merging observable arrays. Ended up coming up with a totally different solution to displaying scores by calling functions from within the template instead. Was able to get all scores displaying and add icons on the league page to show whether user is currently winning or losing. Moved on to working on analytics, used ng2-charts to add a line graph of each song's popularity growth over the week. Currently having issue of the labels not updating to reflect the data, but everything else working well. Problematic for one day leagues used for testing as they do not show any change in popularity. 
 
