@@ -1,3 +1,9 @@
+## Mar 13, 2017
+
+Before Spring Break: implemented ability to create fake data on the fly to quickly test leagues to completion. Fixed issue with notifications not working. Built and released Beta.
+
+During Spring Break: attempted to make things as easy as possible for client to build the app and test on his own iPhone.
+
 ## Feb 27, 2017
 
 Used some basic Ionic styling to make the app look more like an app. Added a SongStat provider so that SongStats can be added directly from the app when songs are added to a league. Fixed a bug in Spotify search where a bad character would make it stop working until the app was restarted.
