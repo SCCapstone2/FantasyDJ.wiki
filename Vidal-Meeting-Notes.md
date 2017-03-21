@@ -1,3 +1,9 @@
+### Mar 21, 2017
+
+We agreed on RC1 Issues.
+
+Only @phildopus attended.
+
 ### Feb 28, 2017
 
 Demo: creating leagues, adding songs, showing analytics works.
