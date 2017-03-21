@@ -1,3 +1,7 @@
+## Mar 20, 2017
+
+Did not work on anything.
+
 ## Mar 13, 2017
 
 Before Spring Break: implemented ability to create fake data on the fly to quickly test leagues to completion. Fixed issue with notifications not working. Built and released Beta.
