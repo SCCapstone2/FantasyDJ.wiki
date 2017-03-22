@@ -52,4 +52,4 @@
 
 ## Week 9 (March 13th - 17th): Got feedback from the beta release, and have begun working on some of the issues like expanding preview capabilities and such.
 
-## Week 10 ( March 20th - 24th): 
+## Week 10 ( March 20th - 24th): Missed the meeting with Vidal, however I am told that it went well and we are progressing nicely. 
