@@ -50,4 +50,6 @@
 
 ## Week 8 (March 6th - 10th): Spring Break
 
-## Week 9 (March 13th - 17th):
+## Week 9 (March 13th - 17th): Got feedback from the beta release, and have begun working on some of the issues like expanding preview capabilities and such.
+
+## Week 10 ( March 20th - 24th): 
