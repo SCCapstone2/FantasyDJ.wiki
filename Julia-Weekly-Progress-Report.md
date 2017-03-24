@@ -1,4 +1,10 @@
-### Week 22 ( Mar 6 - 13 )
+### Week 24 ( Mar 20 - Mar 26 ) 
+Working on redesigning league page.
+
+### Week 23 ( Mar 13 - 19 )
+Redesigned analytics page based on Vidal's feedback.
+
+### Week 22 ( Mar 6 - 12 )
 Spring break.
 
 ### Week 21 ( Feb 27 - Mar 5 )
