@@ -1,3 +1,7 @@
+## Mar 27, 2017
+
+Have not been able to accomplish much thanks to outside projects, but did get some good direction from Dr. Vidal regarding a feature enhancement. Also, attempts at improving login persistence have not been successful.
+
 ## Mar 20, 2017
 
 Did not work on anything.
