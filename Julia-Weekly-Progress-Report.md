@@ -1,3 +1,6 @@
+### Week 25 ( Mar 27 - Apr 1 )
+Continued redesigning league page, along with analytics and home page.
+
 ### Week 24 ( Mar 20 - Mar 26 ) 
 Working on redesigning league page.
 
