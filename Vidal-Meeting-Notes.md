@@ -1,3 +1,11 @@
+### Apr 4, 2017
+
+Word on Design of pages. Will be implementing [#91](../issues/91) for RC1
+
+The few remaining open Issues are mostly dealt with. They bill be closed before RC1.
+
+Demo: app looks really good. 
+
 ### Mar 21, 2017
 
 We agreed on RC1 Issues.
