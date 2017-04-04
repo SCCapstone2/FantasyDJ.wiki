@@ -1,3 +1,7 @@
+## Apr 03, 2017
+
+Mostly worked (unsuccessfully) on trying to get Spotify to not log out after one hour on mobile. Also, added the ability to import top 200 hits daily via the housekeeper process.
+
 ## Mar 27, 2017
 
 Have not been able to accomplish much thanks to outside projects, but did get some good direction from Dr. Vidal regarding a feature enhancement. Also, attempts at improving login persistence have not been successful.
