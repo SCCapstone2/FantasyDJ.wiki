@@ -1,3 +1,6 @@
+### Week 26 ( Apr 2 - Apr 8)
+More last minute design changes, closed all issues relating to design, made new icons for home page, changed song preview functionality to allow pause and continue play in the search page. 
+
 ### Week 25 ( Mar 27 - Apr 1 )
 Continued redesigning league page, along with analytics and home page.
 
