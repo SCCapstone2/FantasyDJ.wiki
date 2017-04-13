@@ -1,3 +1,7 @@
+## Apr 10, 2017
+
+Integrated ng2-cordova-oauth to replace homegrown oauth, but didn't fix mobile login problem. Changed to Authorization Code flow instead of Implicit Grant flow for Spotify auth on mobile, and finally fixed the problem. Made some last-minute tweaks to the theme. Released RC1.
+
 ## Apr 03, 2017
 
 Mostly worked (unsuccessfully) on trying to get Spotify to not log out after one hour on mobile. Also, added the ability to import top 200 hits daily via the housekeeper process.
