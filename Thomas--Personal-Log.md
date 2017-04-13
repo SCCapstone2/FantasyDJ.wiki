@@ -57,3 +57,5 @@
 ## Week 11 ( March 27th - 31st): Have been busy with outside projects, however I have made progress with creating a ubiquitous preview of songs. I hope to get to fixing the album placeholder images as well.
 
 ## Week 12 ( April 3rd - 7th): Still working on preview of songs within search, as well as a few other small features in the app. Looked into the group that we were assigned, will build and test soon. 
+
+## Week 12 ( April  10th- 14th):  RC1 seems to have been a success, and testing on Gamecock study has commenced. Initially I am having trouble running their app and running into a bunch of issues. I am going to attribute this to my emulator, and update this entry upon further review. 
