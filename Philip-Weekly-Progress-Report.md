@@ -1,6 +1,6 @@
 ## Apr 10, 2017
 
-Integrated ng2-cordova-oauth to replace homegrown oauth, but didn't fix mobile login problem. Changed to Authorization Code flow instead of Implicit Grant flow for Spotify auth on mobile, and finally fixed the problem. Made some last-minute tweaks to the theme. Released RC1.
+Integrated ng2-cordova-oauth to replace homegrown oauth, but didn't fix mobile login problem. Changed to Authorization Code flow instead of Implicit Grant flow for Spotify auth on mobile, and finally fixed the problem. Added tutorial slides to show on first run. Made some very last-minute tweaks to the theme. Released RC1.
 
 ## Apr 03, 2017
 
