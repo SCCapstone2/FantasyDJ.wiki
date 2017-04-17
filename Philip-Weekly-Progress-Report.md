@@ -1,3 +1,7 @@
+## Apr 17, 2017
+
+Searched for bugs on GamecockStudy app for the QA milestone.
+
 ## Apr 10, 2017
 
 Integrated ng2-cordova-oauth to replace homegrown oauth, but didn't fix mobile login problem. Changed to Authorization Code flow instead of Implicit Grant flow for Spotify auth on mobile, and finally fixed the problem. Added tutorial slides to show on first run. Made some very last-minute tweaks to the theme. Released RC1.
