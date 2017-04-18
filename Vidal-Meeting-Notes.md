@@ -1,3 +1,11 @@
+### Apr 18, 2017
+
+Tom did not attend.
+
+Did not use theming template.
+
+All issues closed. Work on remaining milestones.
+
 ### Apr 4, 2017
 
 Word on Design of pages. Will be implementing [#91](../issues/91) for RC1
