@@ -1,3 +1,9 @@
+### Week 28 ( Apr 16 - Apr 22)
+Closed bug relating to song preview. Wrote script for video, recorded, and synced video and audio together. Also created website using github pages. 
+
+### Week 27 ( Apr 9 - Apr 15)
+Began testing Gamecock Study app. Found multiple bugs.
+
 ### Week 26 ( Apr 2 - Apr 8)
 More last minute design changes, closed all issues relating to design, made new icons for home page, changed song preview functionality to allow pause and continue play in the search page. 
 
