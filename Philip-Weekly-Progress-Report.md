@@ -1,3 +1,7 @@
+## Apr 24, 2017
+
+Fixed and/or deferred bugs found by QA team. Old AngularCLI-based testing system was broken because of updates, so I switched them to Karma CLI. Set up automated Travis CI builds. Met with group to capture video and audio for website.
+
 ## Apr 17, 2017
 
 Searched for bugs on GamecockStudy app for the QA milestone.
