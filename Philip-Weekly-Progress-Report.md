@@ -1,6 +1,6 @@
 ## May 1, 2017
 
-Made and collected last-minute changes to code before making 1.0 release. Met with team for preparation of demo presentation.
+Made some last-minute changes to code (mostly method comments) before making 1.0 release. Added MIT license file. Met with team for preparation of demo presentation.
 
 ## Apr 24, 2017
 
