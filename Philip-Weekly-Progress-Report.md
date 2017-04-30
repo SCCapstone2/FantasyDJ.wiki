@@ -1,3 +1,7 @@
+## May 1, 2017
+
+Made and collected last-minute changes to code before making 1.0 release. Met with team for preparation of demo presentation.
+
 ## Apr 24, 2017
 
 Fixed and/or deferred bugs found by QA team. Old AngularCLI-based testing system was broken because of updates, so I switched them to Karma CLI. Set up automated Travis CI builds. Met with group to capture video and audio for website.
