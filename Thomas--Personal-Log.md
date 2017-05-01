@@ -58,4 +58,11 @@
 
 ## Week 12 ( April 3rd - 7th): Still working on preview of songs within search, as well as a few other small features in the app. Looked into the group that we were assigned, will build and test soon. 
 
-## Week 12 ( April  10th- 14th):  RC1 seems to have been a success, and testing on Gamecock study has commenced. Initially I am having trouble running their app and running into a bunch of issues. I am going to attribute this to my emulator, and update this entry upon further review. 
+## Week 13 ( April  10th- 14th):  RC1 seems to have been a success, and testing on Gamecock study has commenced. Initially I am having trouble running their app and running into a bunch of issues. I am going to attribute this to my emulator, and update this entry upon further review. 
+
+## Week 14 ( April  17th- 21st): We didn't get too many issues added to our repo during QA. I still had trouble logging into the application and added an addendum to Julia's issue referencing that. 
+
+## Week 15 ( April  24th- 28th): Didn't do much of anything this week.
+
+## Week 16 ( May 1st): Gave our final capstone presentation. I think it went pretty well.
+
